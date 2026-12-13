@@ -5,12 +5,12 @@
 - 🎓 Computer engineering student in Norway
 - 🧩 Currently building a **sudoku scanner** that reads printed and handwritten digits from a photo
 - 🧠 Interested in machine learning, computer vision and web development
-- 📚 Learning back-end development on [Boot.dev](https://www.boot.dev/u/BOOTDEV_BRUKARNAMN)
+- 📚 Learning back-end development on [Boot.dev](https://www.boot.dev/u/olikve02)
 - 🎳 Off the keyboard: bowling, and working on my hook
 
 <h3 align="left">Featured project</h3>
 
-**[Sudoku Scanner](https://github.com/GITHUB_BRUKARNAMN/SUDOKU_REPO)**: a web app that reads a sudoku from a photo.
+**[Sudoku Scanner](https://github.com/olikve02/Sudoku-Helper)**: a web app that reads a sudoku from a photo.
 
 - 📷 Finds the board in the image and crops it into 9×9 cells with OpenCV.js
 - 🔍 Turns every cell into a clean 28×28 image and removes noise, such as ink showing through from the back of the page
