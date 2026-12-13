@@ -1,4 +1,4 @@
-<h1 align="left">Hi there, I'm Oliver👋</h1>
+<h1 align="left">Hi there, I'm Oliver 👋</h1>
 
 <h3 align="left">About me</h3>
 
@@ -10,7 +10,7 @@
 
 <h3 align="left">Featured project</h3>
 
-**[Sudoku Scanner](https://github.com/olikve02/Sudoku-Helper)**: a web app that reads a sudoku from a photo.
+**[Sudoku Scanner](https://github.com/GITHUB_BRUKARNAMN/SUDOKU_REPO)**: a web app that reads a sudoku from a photo.
 
 - 📷 Finds the board in the image and crops it into 9×9 cells with OpenCV.js
 - 🔍 Turns every cell into a clean 28×28 image and removes noise, such as ink showing through from the back of the page
@@ -58,10 +58,10 @@
 
 <h3 align="left">Boot.dev</h3>
 
-<a href="https://www.boot.dev/u/BOOTDEV_BRUKARNAMN" target="_blank" rel="noreferrer">boot.dev/u/BOOTDEV_BRUKARNAMN</a>
+<a href="https://www.boot.dev/u/olikve02" target="_blank" rel="noreferrer">boot.dev/u/olikve02</a>
 
 <p align="center">
-  <a href="https://www.boot.dev/u/BOOTDEV_BRUKARNAMN" target="_blank" rel="noreferrer">
-    <img src="https://api.boot.dev/v1/users/public/BOOTDEV_BRUKAR_ID/thumbnail" alt="Boot.dev profile">
+  <a href="https://www.boot.dev/u/olikve02" target="_blank" rel="noreferrer">
+    <img src="https://api.boot.dev/v1/users/public/efa7d693-e923-4353-b26a-eeefc316adbb/thumbnail" alt="Boot.dev profile">
   </a>
 </p>
