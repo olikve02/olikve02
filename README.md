@@ -57,8 +57,8 @@
 </table>
 
 <h3 align="left">Boot.dev</h3>
-
-<a href="https://www.boot.dev/u/olikve02" target="_blank" rel="noreferrer">boot.dev/u/olikve02</a>
+Here is my
+<a href="https://www.boot.dev/u/olikve02" target="_blank" rel="noreferrer">profile</a>
 
 <p align="center">
   <a href="https://www.boot.dev/u/olikve02" target="_blank" rel="noreferrer">
