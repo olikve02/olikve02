@@ -1,4 +1,4 @@
-<h1 align="left">Hi there, I'm DITT_NAVN 👋</h1>
+<h1 align="left">Hi there, I'm Oliver👋</h1>
 
 <h3 align="left">About me</h3>
 
